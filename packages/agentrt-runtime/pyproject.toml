@@ -32,7 +32,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://mr16666.com/products"
+Homepage = "https://nimbfuse.com"
 Source = "https://github.com/ducanh8888/agent_runtime"
 
 [tool.setuptools.packages.find]
